@@ -8,6 +8,13 @@ import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.Toast;
+import android.view.Menu;
+import android.view.MenuItem;
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
+
+
+
 
 import androidx.activity.EdgeToEdge;
 import androidx.activity.result.ActivityResult;
@@ -104,7 +111,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
                             if (data != null && data.getExtras() != null) {
                                 Date d = (Date) data.getExtras().get("date");
                                 if (d != null) {
-                                    Toast.makeText(MainActivity.this, d.toString(), 3000).show();
+                                    Toast.makeText(MainActivity.this, d.toString(), Toast.LENGTH_LONG).show();
                                 }
                             }
                         }
@@ -115,7 +122,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
     public void onBonjour(View v) {
         String message = "Bonjour";
-        Toast.makeText(this, message, 2000).show();
+        Toast.makeText(this, message, Toast.LENGTH_LONG).show();
         Log.i("BONJOUR", message);
     }
 
@@ -134,4 +141,43 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             page2Launcher.launch(intent);
         }
     }
+
+
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+    public boolean onOptionsItemSelected(MenuItem item) {
+        if (item.getItemId() == R.id.item_lang) {
+
+            LocaleListCompat current = AppCompatDelegate.getApplicationLocales();
+            String lang = current.toLanguageTags();
+            if (lang != null && lang.startsWith("en")) {
+                LocaleListCompat appLocale = LocaleListCompat.forLanguageTags("fr");
+                AppCompatDelegate.setApplicationLocales(appLocale);
+
+
+            } else {
+                LocaleListCompat appLocale = LocaleListCompat.forLanguageTags("en");
+                AppCompatDelegate.setApplicationLocales(appLocale);
+
+            }
+            invalidateOptionsMenu();
+
+            return true;
+
+        }
+        return super.onOptionsItemSelected(item);
+
+
+
+
+
+
+    }
+
+
+
+
+
 }

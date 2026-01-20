@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">DemoMobile</string>
+
+    <string name="menu_lang">French</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="bonjour_msg">Hello</string>
+    <string name="page2_label">Page 2</string>
+    <string name="photo_label">Photo</string>
+    <string name="retour_label">Back</string>
+    <string name="localisation_label">Location</string>
+    <string name="info_placeholder">empty or placeholder</string>
+    <string name="loc_placeholder">TextView</string>
+    <string name="loc_non_dispo">Location not available</string>
+    <string name="loc_en_cours">Getting location...</string>
+</resources>

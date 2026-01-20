@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">DémoMobile</string>
+    <string name="menu_lang">Anglais</string>
+    <string name="bonjour_msg">Bonjour</string>
+    <string name="page2_label">Page 2</string>
+    <string name="photo_label">Photo</string>
+    <string name="retour_label">Retour</string>
+    <string name="localisation_label">Localisation</string>
+    <string name="loc_non_dispo">Localisation non disponible</string>
+    <string name="loc_en_cours">Localisation en cours...</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="info_placeholder">vide ou provisoir</string>
+    <string name="loc_placeholder">TextView</string>
+
+
+
+
+
 </resources>

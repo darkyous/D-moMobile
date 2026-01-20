@@ -100,6 +100,7 @@ public class Page2 extends AppCompatActivity {
                 if (location != null) {
                     double lat = location.getLatitude();
                     double lon = location.getLongitude();
+                    tvLoc.setText(lat + ", " + lon);
 
                     demanderMeteo(lat, lon);
                 } else {
@@ -166,7 +167,8 @@ public class Page2 extends AppCompatActivity {
 
                     runOnUiThread(new Runnable() {
                         @Override
-                        public void run(tvLoc.setText(txt);
+                        public void run() {
+                            tvLoc.setText(txt);
                         }
                     });
 
@@ -181,4 +183,5 @@ public class Page2 extends AppCompatActivity {
             }
         }).start();
     }
+
 }

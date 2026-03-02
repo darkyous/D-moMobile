@@ -30,7 +30,7 @@ import java.io.InputStreamReader;
 import java.net.URL;
 import org.json.JSONObject;
 
-public class Page2 extends AppCompatActivity {
+public class  Page2 extends AppCompatActivity {
 
     private static final int CODE_RETOUR_PAGE2 = 2;
     private TextView tvLoc;
